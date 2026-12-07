@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drifter Labs</title>
+  <meta name="description" content="Drifter 54's portfolio: projects and communication.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="video-lightbox" id="videoLightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Kapat">
+      ×
+    </button>
+    <video id="lightboxVideo" controls autoplay loop playsinline></video>
+  </div>
+
+  <header class="topbar">
+  <a href="#home" class="logo">
+    <img src="12.png" alt="Driftered.Labs Logo" class="header-logo">Driftered<span>.Labs</span>
+  </a>
+
+    <!-- MÜZİK ÇALAR -->
+    <section class="music-player" aria-label="Developers Playlist">
+      <div class="player-brand">
+        <div class="player-equalizer" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <div class="player-status-box">
+          <strong id="playerStatus">READY TO PLAY</strong>
+          <small>PLAYLIST</small>
+        </div>
+      </div>
+
+      <div class="player-track">
+        <strong id="trackTitle">Track 01</strong>
+        <small id="trackArtist">Developers Playlist</small>
+      </div>
+
+      <div class="player-main-controls">
+        <button class="player-icon-btn" id="shuffleBtn" type="button" aria-label="Karıştır" aria-pressed="false" title="Karıştır">⇄</button>
+        <button class="player-icon-btn" id="previousBtn" type="button" aria-label="Önceki parça" title="Önceki">⏮</button>
+        <button class="player-play-btn" id="playBtn" type="button" aria-label="Oynat" title="Oynat / Duraklat">▶</button>
+        <button class="player-icon-btn" id="nextBtn" type="button" aria-label="Sonraki parça" title="Sonraki">⏭</button>
+        <button class="player-icon-btn" id="repeatBtn" type="button" aria-label="Tekrar: kapalı" title="Tekrar">↻</button>
+      </div>
+
+      <div class="player-timeline">
+        <span id="currentTime">0:00</span>
+        <input class="player-range seek-range" id="seekBar" type="range" min="0" max="1000" value="0" aria-label="İlerleme çubuğu">
+        <span id="duration">0:00</span>
+      </div>
+
+      <div class="player-extra-controls">
+        <span class="volume-icon" aria-hidden="true">🔊</span>
+        <input class="player-range volume-range" id="volumeBar" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Ses seviyesi">
+        <button class="player-icon-btn" id="playlistToggle" type="button" aria-expanded="false" aria-controls="playlistPanel" title="Çalma listesi">☰</button>
+      </div>
+
+      <div class="player-playlist" id="playlistPanel" hidden>
+        <div class="playlist-heading">
+          <strong>Çalma Listesi</strong>
+          <span id="trackCount">1 TRACK</span>
+        </div>
+        <ol id="playlistItems"></ol>
+        <p class="playlist-hint">.</p>
+      </div>
+
+      <audio id="playlistAudio" preload="metadata"></audio>
+    </section>
+
+    <nav class="nav desktop-nav">
+      <a href="#home">Ana sayfa</a>
+      <a href="#projects">Projeler</a>
+      <a href="#about">Hakkımda</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- GİRİŞ -->
+    <section id="home" class="hero">
+      <p class="wave"> come inside.</p>
+      <h1>Selam, ben <em id="name">Adın</em>.</h1>
+      <p class="typing">Ben bir <span id="typed"></span><i class="caret"></i></p>
+      <p class="lead">"Mevcut Olmayan Nötr Kısımlarını Pozitif Yapıyorum.." ~drifter54</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Projelere göz at</a>
+        <a class="btn" href="#contact">Merhaba de</a>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projelerim</h2>
+      <div id="filters" class="filters"></div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <!-- HAKKIMDA -->
+    <section id="about" class="section about">
+      <h2>Biraz kendimden</h2>
+      <p>3,5 yıldır geliştiriciyim son 4-5 aydır çok aktifim ve bir sürü alanda proje çıkarmaya başladım yalan olmasın hepsini sıkıldığım için yaptım öyle eksikti bende yaptım falan dersem bazen inanmayın, benim için önemli olan bir şeyin eksikliğini gidermek ve birisinin bundan yarandığını bilmek. ayrıca terminalde birşey derlenirse güzel oluyor benim için tekte derlenince ayrı güzel oluyor çerçeveletip duvara asarım mesela. açıkçası bunlar genelde benim farkettiğim eksiklikler oluyor eğer isterseniz sizde projelerimin genel düzeyine bakıp haddi aşmayarak bir proje fikrinde bulunabilirsiniz aşağıda bağlantıları koyacağım, lütfen githubu tercih edin.</p>
+      <ul class="skills" id="skills"></ul>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="contact" class="section contact">
+      <h2>Communication;</h2>
+      <p>link aşağıdadır ->, (ツ)</p>
+      <a class="btn primary" href="https://github.com/mahmudplayer/driftered">Github</a>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span>Driftered.Labs</footer>
+
+  <!-- MOBİL ALT MENÜ (body doğrudan çocuğu) -->
+  <nav class="nav mobile-nav" aria-label="Mobil navigasyon">
+    <a href="#home">Ana sayfa</a>
+    <a href="#projects">Projeler</a>
+    <a href="#about">Hakkımda</a>
+    <a href="#contact">İletişim</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
