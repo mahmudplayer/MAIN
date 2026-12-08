@@ -217,6 +217,10 @@ renderFilters();
 renderProjects();
 
 const PLAYLIST = [
+  { title: "Sakura zxq", artist: "Developers Playlist", src: "./music/Sakura zxq 1 hour.mp3" },
+  { title: "Undercity", artist: "Developers Playlist", src: "./undercity.mp3" },
+  { title: "?_916", artist: "Developers Playlist", src: "./lmırl.mp3" },
+  { title: "U.D.ML.", artist: "Developers Playlist", src: "./U.D. megalovania 1hr .mp3" },
 ];
 
 (function initMusicPlayer() {
